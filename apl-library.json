@@ -1,0 +1,20 @@
+{
+  "name": "mocket",
+  "package": "mocket",
+  "version": "1.0.0",
+  "title": "مكتبة mocket — مكتبة mocket للغة APL للغة APL",
+  "description": "مكتبة mocket للغة APL. كلمات عربية للغة APL تلف حزمة mocket.",
+  "entry": "mocket_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "mocket"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "mocket"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-mocket"
+}
