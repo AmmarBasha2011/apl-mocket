@@ -3,7 +3,7 @@
  "package": "mocket",
  "version": "1.0.0",
  "title": "مكتبة mocket للغة APL",
- "description": "مكتبة mocket للغة APL. كلمات عربية للغة APL تلف حزمة mocket.",
+ "description": "محاكاة الاتصالات الشبكية في الاختبارات بأسماء عربية: تسجيل الطلبات والتعامل معها.",
  "entry": "mocket_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
